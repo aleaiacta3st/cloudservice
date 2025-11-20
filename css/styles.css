@@ -718,6 +718,11 @@ a {
     transform: translateY(5px);
 }
 
+.nav__brand img {
+    max-height: 70px;
+    width: auto;
+}
+
 @media screen and (min-width: 768px) {
     .nav__toggler{
         display: none;
@@ -881,9 +886,15 @@ a {
     text-align: center;
 }
 
-.footer__brand img {
+/* .footer__brand img {
     width: 100%;
     max-width: 230px;
+} */
+
+.footer__brand img {
+    max-width: 120px;
+    max-height: 100px;
+    width: auto;
 }
 
 .footer__copyright {
